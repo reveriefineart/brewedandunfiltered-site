@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create your profile · Brewed &amp; Unfiltered</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+nav.top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+nav.top ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:15px;font-weight:500}
+nav.top ul a{text-decoration:none}
+.layout{display:flex;flex-wrap:wrap;gap:56px;padding-top:48px;padding-bottom:104px;align-items:flex-start}
+.intro{flex:1 1 360px;min-width:0;position:sticky;top:24px}
+.intro p.body{margin:24px 0 0;font-size:18px;line-height:1.55;color:#3B322C;max-width:460px}
+.prompts{margin:32px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.prompts li{border:1.5px solid var(--ink);border-radius:999px;padding:9px 16px;font-size:15px;font-weight:500;background:#fff}
+.li-tip{margin-top:32px;background:var(--ink);color:var(--bone);border-radius:24px;padding:24px}
+.li-tip b{display:block;font-size:17px;margin-bottom:8px}
+.li-tip ol{margin:0;padding-left:20px;font-size:15px;line-height:1.6;color:var(--mute-d)}
+.formcard{flex:999 1 560px;min-width:0}
+footer{border-top:1px solid #CFC3B6;color:var(--mute)}
+footer a{font-weight:600}
+@media (max-width:900px){.intro{position:static}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav class="top" aria-label="Main">
+<a class="wm" href="portal.html" aria-label="Brewed & Unfiltered home"><b>BREWED</b><i>&amp; unfiltered</i></a>
+<ul>
+<li><a href="portal.html#ask">Ask the Table</a></li>
+<li><a href="portal.html#popups">Pop-Up Pours</a></li>
+<li><a href="meet.html">Meet the Table</a></li>
+<li><a class="btn btn-ink" href="#profile" style="min-height:44px;padding:10px 20px">Your profile</a></li>
+</ul>
+</nav>
+</header>
+
+<main class="wrap layout">
+<section class="intro">
+<p class="eyebrow">Members only · Totally optional</p>
+<h1 style="font-size:clamp(48px,6vw,84px)">Introduce<br><span class="serif">yourself.</span></h1>
+<p class="body">A profile helps the women around the table find you between Pours: for a coffee chat, a gut-check, or a "wait, you do that too?" moment. Share as much or as little as you like. Only approved members can see profiles, and you can ask to be removed any time.</p>
+<ul class="prompts" aria-label="A few of the prompts">
+<li>My go-to coffee order…</li>
+<li>The hill I'll die on at work…</li>
+<li>Currently figuring out…</li>
+<li>A win I'm proud of…</li>
+<li>My superpower at the table…</li>
+<li>Who's at home…</li>
+<li>My unfiltered truth…</li>
+</ul>
+<div class="li-tip">
+<b>Grab your LinkedIn link in 10 seconds</b>
+<ol>
+<li>Open LinkedIn and tap your photo, then "View profile."</li>
+<li>Copy the address from your browser (or "Share profile" → "Copy link" on the app).</li>
+<li>Paste it in the LinkedIn field. We'll add a "Connect on LinkedIn" button to your card.</li>
+</ol>
+</div>
+</section>
+<section class="formcard" id="profile" aria-label="Create your profile form">
+<div class="card"><iframe class="embed" title="Create your profile form" src="https://airtable.com/embed/appJv8TDMimt5Jgtp/shrTuRUcdOUwnTylw" height="2400" loading="lazy"></iframe></div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span style="display:flex;align-items:center;gap:12px"><img class="badge" src="favicon.svg" alt="" width="44" height="44">Founded and hosted by Sara</span>
+<span style="display:flex;flex-wrap:wrap;gap:20px"><a href="mailto:hello@brewedandunfiltered.com">hello@brewedandunfiltered.com</a><a href="https://www.linkedin.com/groups/14777309/">LinkedIn group</a></span>
+</div>
+</footer>
+</body>
+</html>
