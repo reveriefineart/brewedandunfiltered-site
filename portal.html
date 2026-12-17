@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brewed &amp; Unfiltered · Pull up a chair</title>
+<meta name="description" content="A monthly, confidential virtual table for women in every industry.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+nav.top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+nav.top ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:15px;font-weight:500}
+nav.top ul a{text-decoration:none}
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-end;padding-top:48px;padding-bottom:88px}
+.hero>div:first-child{flex:999 1 560px;min-width:0}
+.next{flex:1 1 340px;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:16px}
+.next .date{font-family:Archivo,sans-serif;font-weight:800;font-size:40px;line-height:1;letter-spacing:-.02em;margin:0}
+.next small{font-size:13px;color:#A99C91;line-height:1.5}
+.band{background:var(--sand)}
+.modes{display:flex;flex-wrap:wrap;gap:32px;align-items:center;padding-top:56px;padding-bottom:56px}
+.modes h2{flex:1 1 220px;font-size:34px;font-weight:800;line-height:1.05}
+.grid4{flex:999 1 620px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.mode{background:var(--bone);border-radius:20px;padding:22px}
+.mode b{display:block;font-size:17px;margin-bottom:6px}
+.mode span{font-size:15px;line-height:1.45;color:var(--mute)}
+.split{display:flex;flex-wrap:wrap;gap:56px;padding-top:104px;padding-bottom:104px}
+.split>div:first-child{flex:1 1 360px;min-width:0}
+.split>.card{flex:999 1 540px;min-width:0}
+.split p.body{margin:24px 0 0;font-size:18px;line-height:1.55;color:#3B322C;max-width:440px}
+.pops{padding-top:104px;padding-bottom:104px}
+.pops .head{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between}
+.pops .head p{margin:20px 0 0;font-size:18px;line-height:1.55;color:var(--mute-d);max-width:640px}
+.popgrid{margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.pop{border:1px solid var(--line);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px;background:#211A16}
+.pop time{font-size:13px;color:#A99C91}
+.pop h3{font-weight:700;font-size:22px;line-height:1.2;letter-spacing:-.01em}
+.pop p{margin:0 0 6px;font-size:15px;color:var(--mute-d)}
+.pop .btn{margin-top:auto;color:var(--bone)}
+#rsvp-wrap{margin-top:40px;display:none}
+#rsvp-wrap.open{display:block}
+.rules{padding-top:104px;padding-bottom:88px}
+.rules ol{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));border-top:1.5px solid var(--ink)}
+.rules li{padding:28px 24px 28px 0;border-bottom:1px solid #CFC3B6}
+.rules .n{font-family:Archivo,sans-serif;font-weight:800;font-size:15px;color:var(--coral-ink);margin:0 0 10px}
+.rules b{display:block;font-size:18px;margin-bottom:8px}
+.rules span{font-size:15px;line-height:1.5;color:var(--mute)}
+.join{background:var(--coral);border-radius:36px;padding:48px;display:flex;flex-wrap:wrap;gap:40px;margin-bottom:104px}
+.join>div:first-child{flex:1 1 320px;min-width:0}
+.join h2{font-size:clamp(48px,6vw,64px)}
+.join p{margin:24px 0 0;font-size:18px;line-height:1.55;max-width:400px}
+.join .card{flex:999 1 520px;min-width:0;background:var(--bone)}
+footer{border-top:1px solid #CFC3B6;color:var(--mute)}
+footer a{font-weight:600}
+@media (max-width:640px){.join{padding:28px}.next{padding:24px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav class="top" aria-label="Main">
+<a class="wm" href="portal.html" aria-label="Brewed & Unfiltered home"><b>BREWED</b><i>&amp; unfiltered</i></a>
+<ul>
+<li><a href="#ask">Ask the Table</a></li>
+<li><a href="#popups">Pop-Up Pours</a></li>
+<li><a href="#rules">House Rules</a></li>
+<li><a class="btn btn-ink" href="#join" style="min-height:44px;padding:10px 20px">Pull up a chair</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section class="wrap hero">
+<div>
+<p class="eyebrow">A women's network · Back for 2027</p>
+<h1>Pull up a chair.<br>Say it <span class="serif">unfiltered.</span></h1>
+<p class="lede" style="margin-top:32px">A monthly, confidential virtual table for women in every industry. Vent about work, crowdsource a tough call, celebrate a win, or just talk about your pup. Camera on, camera off, or just listening — you belong here.</p>
+<p style="margin-top:36px;display:flex;flex-wrap:wrap;gap:12px"><a class="btn btn-coral" href="#join">Request your seat</a><a class="btn btn-line" href="#ask">Bring a challenge</a></p>
+</div>
+<aside class="next dark" aria-label="The next Pour">
+<p class="eyebrow" style="margin:0">The next Pour · Monthly on Zoom</p>
+<p class="date">Thu, Jan 21</p>
+<p style="margin:0;font-size:17px;color:var(--mute-d)">12:00–1:00 PM CT · 60 minutes</p>
+<button class="btn btn-coral" type="button" data-event="Monthly Pour Thu Jan 21">RSVP for this Pour</button>
+<small>Your Zoom link is sent privately when you RSVP, never posted here.</small>
+</aside>
+</section>
+
+<section class="band" aria-label="Come as you are">
+<div class="wrap modes">
+<h2>Come as<br>you are.</h2>
+<div class="grid4">
+<div class="mode"><b>Camera on</b><span>Jump in, talk it out, take the hot seat.</span></div>
+<div class="mode"><b>Camera off</b><span>Still fully here. No explanation needed.</span></div>
+<div class="mode"><b>Just listening</b><span>Sip your coffee. Soak it in. Speak when you want.</span></div>
+<div class="mode"><b>Chat-first</b><span>Type it instead. The chat counts.</span></div>
+</div>
+</div>
+</section>
+
+<section class="wrap split" id="ask">
+<div>
+<p class="eyebrow">Ask the Table</p>
+<h2>What's on your <span class="serif">mind?</span></h2>
+<p class="body">Drop a challenge, a question, a win or a topic before the next Pour. Go anonymous if you'd like. A few get picked for the table each month, and only the host sees who sent what.</p>
+</div>
+<div class="card"><iframe class="embed" title="Ask the Table form" src="https://airtable.com/embed/appJv8TDMimt5Jgtp/shr32vJ40s5zK63UW" height="760" loading="lazy"></iframe></div>
+</section>
+
+<section class="dark" id="popups">
+<div class="wrap pops">
+<div class="head">
+<div>
+<p class="eyebrow">Pop-Up Pours · Between the monthly Pours</p>
+<h2>Can't wait a month? <span class="serif" style="white-space:nowrap">Pop one up.</span></h2>
+<p>Short, topic-led chats twice a month: a Monday-morning coffee and a Wednesday-afternoon reset. The topics come straight from what you send to the table.</p>
+</div>
+<a class="btn btn-coral" href="#ask">Suggest a topic</a>
+</div>
+<div class="popgrid">
+<article class="pop"><time>Wed, Jan 27 · 3:30 PM CT</time><h3>Asking for more: raises, rates &amp; promotions</h3><p>Hosted by Sara · 30 min on Zoom</p><button class="btn btn-line" type="button" data-event="Pop-Up Wed Jan 27 Asking for more">Save my spot</button></article>
+<article class="pop"><time>Mon, Feb 1 · 8:30 AM CT</time><h3>Boundaries, burnout &amp; the juggle</h3><p>Hosted by Sara · 30 min on Zoom</p><button class="btn btn-line" type="button" data-event="Pop-Up Mon Feb 1 Boundaries and burnout">Save my spot</button></article>
+<article class="pop"><time>Wed, Feb 24 · 3:30 PM CT</time><h3>Career pivots: what comes next?</h3><p>Hosted by Sara · 30 min on Zoom</p><button class="btn btn-line" type="button" data-event="Pop-Up Wed Feb 24 Career pivots">Save my spot</button></article>
+<article class="pop"><time>Mon, Mar 1 · 8:30 AM CT</time><h3>Leading through change (and difficult people)</h3><p>Hosted by Sara · 30 min on Zoom</p><button class="btn btn-line" type="button" data-event="Pop-Up Mon Mar 1 Leading through change">Save my spot</button></article>
+</div>
+<div id="rsvp-wrap" class="card" style="background:var(--bone)" tabindex="-1">
+<iframe id="rsvp" class="embed" title="RSVP form" height="620" loading="lazy"></iframe>
+</div>
+</div>
+</section>
+
+<section class="wrap rules" id="rules">
+<p class="eyebrow">House rules</p>
+<h2>Five rules. <span class="serif">Non-negotiable.</span></h2>
+<ol>
+<li><p class="n">01</p><b>What's said here stays here.</b><span>Share the lessons, never the person or the story.</span></li>
+<li><p class="n">02</p><b>No recordings. Ever.</b><span>No screenshots, no transcripts, no AI note-takers.</span></li>
+<li><p class="n">03</p><b>No pitching.</b><span>Connect, don't sell. Offers wait until someone asks.</span></li>
+<li><p class="n">04</p><b>Show up your way.</b><span>Cameras and speaking are always optional.</span></li>
+<li><p class="n">05</p><b>Peers, not professionals.</b><span>Real talk and support, not legal, medical or financial advice.</span></li>
+</ol>
+</section>
+
+<section class="wrap" id="join">
+<div class="join">
+<div>
+<h2>Save me<br>a seat.</h2>
+<p>Tell us a little about you. Once you're in, you'll get the monthly invite, Pop-Up Pours and the members' space.</p>
+</div>
+<div class="card"><iframe class="embed" title="Request your seat form" src="https://airtable.com/embed/appJv8TDMimt5Jgtp/shrnmsBUzXKXiBpeC" height="1040" loading="lazy"></iframe></div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span style="display:flex;align-items:center;gap:12px"><img class="badge" src="favicon.svg" alt="" width="44" height="44"><a class="wm" href="portal.html" style="font-weight:400"><b style="font-size:18px">BREWED</b><i style="font-size:20px">&amp; unfiltered</i></a></span>
+<span>Founded and hosted by Sara · A confidential space for women</span>
+<span style="display:flex;flex-wrap:wrap;gap:20px"><a href="mailto:hello@brewedandunfiltered.com">hello@brewedandunfiltered.com</a><a href="https://www.linkedin.com/groups/14777309/">LinkedIn group</a></span>
+</div>
+</footer>
+
+<script>
+(function(){
+  var base = 'https://airtable.com/embed/appJv8TDMimt5Jgtp/shreEODgUBQ6ayJYH';
+  var wrap = document.getElementById('rsvp-wrap');
+  var frame = document.getElementById('rsvp');
+  document.querySelectorAll('[data-event]').forEach(function(b){
+    b.addEventListener('click', function(){
+      frame.src = base + '?prefill_Event=' + encodeURIComponent(b.getAttribute('data-event'));
+      wrap.classList.add('open');
+      wrap.scrollIntoView({block:'start'});
+      wrap.focus({preventScroll:true});
+    });
+  });
+})();
+</script>
+</body>
+</html>

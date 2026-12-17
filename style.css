@@ -1,0 +1,31 @@
+:root{--ink:#17120F;--bone:#F3EEE7;--sand:#E9DFD4;--coral:#E4472C;--coral-d:#C93A1E;--coral-ink:#B5341B;--coral-l:#F07A62;--mute:#4A4039;--mute-d:#CFC5BC;--line:#3A312B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bone);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+.wm{display:inline-flex;align-items:baseline;gap:6px;text-decoration:none;white-space:nowrap}
+.wm b{font-family:Archivo,sans-serif;font-weight:900;font-size:22px;letter-spacing:.02em}
+.wm i{font-family:'Instrument Serif',serif;font-size:24px;color:var(--coral-d)}
+.dark .wm i{color:var(--coral-l)}
+.serif{font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;letter-spacing:-.01em;color:var(--coral-d)}
+.dark .serif{color:var(--coral-l)}
+.eyebrow{margin:0 0 18px;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--coral-ink)}
+.dark .eyebrow{color:var(--coral-l)}
+h1,h2,h3{font-family:Archivo,sans-serif;margin:0;letter-spacing:-.03em}
+h1{font-weight:900;font-size:clamp(52px,8vw,116px);line-height:.92}
+h2{font-weight:900;font-size:clamp(40px,5vw,56px);line-height:.95}
+.lede{font-size:20px;line-height:1.5;color:#3B322C;max-width:560px}
+.dark .lede{color:var(--mute-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
+.btn-coral{background:var(--coral);color:var(--ink)}
+.btn-ink{background:var(--ink);color:var(--bone)}
+.btn-line{border-color:currentColor;background:transparent}
+.btn:hover{filter:brightness(1.06)}
+.dark{background:var(--ink);color:var(--bone)}
+.card{background:#fff;border-radius:28px;padding:12px;box-shadow:0 1px 0 #E2D7CB}
+.embed{width:100%;border:0;display:block;border-radius:20px;background:transparent}
+.badge{width:44px;height:44px;flex:none}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding-top:32px;padding-bottom:32px;font-size:14px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
