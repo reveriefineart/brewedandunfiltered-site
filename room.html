@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Room · Brewed &amp; Unfiltered</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/@daily-co/daily-js"></script>
+<style>
+body{background:var(--ink)}
+nav.top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+nav.top ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:15px;font-weight:500}
+nav.top ul a{text-decoration:none}
+.lobby{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start;padding-top:40px;padding-bottom:64px}
+.lobby>div:first-child{flex:999 1 520px;min-width:0}
+.door{flex:1 1 360px;min-width:0;background:var(--bone);color:var(--ink);border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:16px}
+.door h3{font-size:28px;font-weight:800;letter-spacing:-.02em}
+.door p{margin:0;font-size:15px;line-height:1.55;color:var(--mute)}
+.door .btn{width:100%}
+.sched{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid #D8CDC1}
+.sched li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #D8CDC1;font-size:15px}
+.sched li span:last-child{color:var(--mute);text-align:right}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:40px}
+.tip{border:1px solid var(--line);border-radius:22px;padding:22px;background:#211A16}
+.tip b{display:block;font-size:16px;margin-bottom:6px}
+.tip span{font-size:15px;line-height:1.5;color:var(--mute-d)}
+#call{display:none;padding-bottom:48px}
+#call.on{display:block}
+#frame{width:100%;height:min(80vh,820px);border-radius:24px;overflow:hidden;background:#000}
+.callbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:16px}
+.callbar p{margin:0;color:var(--mute-d);font-size:15px}
+footer{border-top:1px solid var(--line);color:#A99C91}
+footer a{color:var(--bone);font-weight:600}
+</style>
+</head>
+<body class="dark">
+<header class="wrap">
+<nav class="top" aria-label="Main">
+<a class="wm" href="portal.html" aria-label="Brewed & Unfiltered home"><b>BREWED</b><i>&amp; unfiltered</i></a>
+<ul>
+<li><a href="portal.html#ask">Ask the Table</a></li>
+<li><a href="portal.html#popups">Pop-Up Pours</a></li>
+<li><a href="meet.html">Meet the Table</a></li>
+<li><a class="btn btn-coral" href="#door" style="min-height:44px;padding:10px 20px">Join the Pour</a></li>
+</ul>
+</nav>
+</header>
+
+<main class="wrap">
+<section class="lobby" id="lobby">
+<div>
+<p class="eyebrow">The Room · Members only</p>
+<h1 style="font-size:clamp(52px,7vw,104px)">Pour yourself<br>a cup. <span class="serif">Come in.</span></h1>
+<p class="lede" style="margin-top:28px">This is where we meet, right here on the site. No apps to download and no links to dig for. Click Join, tell us your name, and Sara will let you in from the lobby.</p>
+<div class="tips">
+<div class="tip"><b>Camera optional</b><span>Turn it on, leave it off, or just listen. You can switch any time.</span></div>
+<div class="tip"><b>The chat counts</b><span>Prefer typing? The chat panel is on the right side of the call.</span></div>
+<div class="tip"><b>On your phone?</b><span>It works in your phone's browser. Allow camera and mic when asked.</span></div>
+<div class="tip"><b>No recordings</b><span>Calls here are never recorded. What's said here stays here.</span></div>
+</div>
+</div>
+<aside class="door" id="door" aria-label="Join the call">
+<h3>Today at the table</h3>
+<ul class="sched">
+<li><span><b>Monthly Pour</b></span><span>3rd Thursday · 12–1 CT</span></li>
+<li><span><b>Coffee Pop-Up</b></span><span>1st Monday · 8:30 CT</span></li>
+<li><span><b>Afternoon Pop-Up</b></span><span>4th Wednesday · 3:30 CT</span></li>
+</ul>
+<p>Doors open 10 minutes before each start time. If you arrive early, you'll wait in the lobby until Sara lets everyone in.</p>
+<button class="btn btn-coral" type="button" id="join">Join the Pour</button>
+<p style="font-size:13px">Trouble joining? <a id="newtab" href="#" target="_blank" rel="noopener">Open the room in a new tab</a> or email <a href="mailto:hello@brewedandunfiltered.com">hello@brewedandunfiltered.com</a>.</p>
+</aside>
+</section>
+
+<section id="call" aria-label="Video call">
+<div class="callbar">
+<p>You're in the room. Be kind, be candid, and keep what's shared here.</p>
+<button class="btn btn-line" type="button" id="leave" style="color:var(--bone)">Leave the call</button>
+</div>
+<div id="frame"></div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span style="display:flex;align-items:center;gap:12px"><img class="badge" src="favicon.svg" alt="" width="44" height="44">Founded and hosted by Sara</span>
+<span style="display:flex;flex-wrap:wrap;gap:20px"><a href="mailto:hello@brewedandunfiltered.com">hello@brewedandunfiltered.com</a><a href="https://www.linkedin.com/groups/14777309/">LinkedIn group</a></span>
+</div>
+</footer>
+
+<script>
+// Paste the Daily room link here once the room is created, e.g. "https://brewedandunfiltered.daily.co/the-pour"
+var ROOM_URL = "";
+(function(){
+  var joinBtn = document.getElementById('join');
+  var leaveBtn = document.getElementById('leave');
+  var lobby = document.getElementById('lobby');
+  var call = document.getElementById('call');
+  var newtab = document.getElementById('newtab');
+  var frame = null;
+  if (!ROOM_URL) {
+    joinBtn.disabled = true;
+    joinBtn.textContent = 'Room opens January 21';
+    newtab.removeAttribute('href');
+    return;
+  }
+  newtab.href = ROOM_URL;
+  joinBtn.addEventListener('click', function(){
+    if (!window.Daily) { window.open(ROOM_URL, '_blank', 'noopener'); return; }
+    lobby.style.display = 'none';
+    call.classList.add('on');
+    frame = window.Daily.createFrame(document.getElementById('frame'), {
+      showLeaveButton: true,
+      iframeStyle: { width: '100%', height: '100%', border: '0', borderRadius: '24px' }
+    });
+    frame.on('left-meeting', leave);
+    frame.join({ url: ROOM_URL });
+    call.scrollIntoView({block:'start'});
+  });
+  function leave(){
+    if (frame) { frame.destroy(); frame = null; }
+    call.classList.remove('on');
+    lobby.style.display = '';
+  }
+  leaveBtn.addEventListener('click', function(){ if (frame) { frame.leave(); } else { leave(); } });
+})();
+</script>
+</body>
+</html>
